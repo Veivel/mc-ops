@@ -1,0 +1,6 @@
+.*
+*.*
+src/
+
+!*.sh
+!.gitignore
